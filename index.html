@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Trương Chí Linh (Brian) – tư vấn vận tải container và vận tải đường bộ tại GLS. Kết nối để nhận phương án và báo giá vận chuyển.">
+<title>Trương Chí Linh | GLS Logistics</title>
+<style>
+:root{--navy:#102f2a;--deep:#09251f;--gold:#e7bd70;--cream:#f5f0e5;--ink:#18332d;--muted:#a9bbb4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:var(--cream);color:var(--ink)}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);background:#f7f3ea;position:sticky;top:0;z-index:5;box-shadow:0 1px 12px #102f2a12}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800}.logo{width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;border:2px solid var(--gold);font-weight:900}
+nav{display:flex;gap:24px;align-items:center}nav a{color:#34443e;text-decoration:none;font-size:14px;font-weight:650}nav a:hover{color:#a77931}.navcta,.btn{background:var(--gold);color:#1d3029!important;padding:13px 22px;border-radius:14px;text-decoration:none;font-weight:800;display:inline-block;box-shadow:0 8px 24px #d9ad5b33}
+.hero{background:radial-gradient(circle at 78% 25%,#31574c 0,#173b33 32%,var(--deep) 78%);color:white;padding:72px max(8vw,28px) 76px;min-height:570px;display:grid;grid-template-columns:1.1fr .8fr;gap:55px;align-items:center}
+.eyebrow{color:var(--gold);font-size:13px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(42px,5vw,66px);line-height:1.06;margin:20px 0 8px;letter-spacing:-2px}.hero h1 span{color:var(--gold)}.hero h2{font-size:21px;color:var(--gold);margin:20px 0 12px}.hero p{font-size:17px;line-height:1.8;color:#d9e2dd;max-width:590px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}.btn.secondary{background:transparent;border:1px solid #9fb7aa;color:white!important;box-shadow:none}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.tag{border:1px solid #78988a;border-radius:30px;padding:7px 12px;color:#dce8e1;font-size:11px;font-weight:800;letter-spacing:.5px}
+.portrait{min-height:390px;border-radius:28px;border:1px solid #a8bcae66;background:linear-gradient(145deg,#e8d9bb,#b8c6b9 45%,#31594d);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:0 25px 70px #0005}.portrait:before{content:"";position:absolute;width:270px;height:270px;border:1px solid #fff8;border-radius:50%;box-shadow:0 0 0 28px #ffffff14,0 0 0 58px #ffffff0c}.monogram{z-index:1;width:190px;height:230px;border-radius:95px 95px 28px 28px;background:linear-gradient(145deg,#203d35,#071d19);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:65px;font-weight:900;border:3px solid #e8c57e;box-shadow:0 20px 35px #0005}.portrait small{position:absolute;bottom:22px;color:#203b32;font-weight:800;letter-spacing:2px}
+section{padding:76px max(8vw,28px)}.section-kicker{color:#a77a35;font-size:12px;letter-spacing:2px;font-weight:900;text-transform:uppercase}.section-title{font-size:clamp(30px,4vw,43px);margin:12px 0 16px;color:#17372f;letter-spacing:-1px}.lead{max-width:760px;color:#60736b;line-height:1.8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.card{background:white;border:1px solid #e7e6dc;border-radius:20px;padding:26px;box-shadow:0 10px 35px #193c2e0a}.card .num{color:#b18745;font-weight:900;font-size:13px;letter-spacing:1px}.card h3{margin:14px 0 9px;font-size:20px}.card p{margin:0;color:#697970;line-height:1.7;font-size:15px}
+.process{background:#eae8dc}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}.step{padding:22px;border-top:3px solid var(--gold);background:#fff9;border-radius:0 0 15px 15px}.step b{font-size:27px;color:#b18745}.step h3{font-size:17px}.step p{font-size:14px;color:#68776f;line-height:1.65}
+.contact{background:var(--deep);color:white}.contact .section-title{color:white}.contact .lead{color:#c1d0c8}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:28px}.contact-box{border:1px solid #5a786b;border-radius:18px;padding:24px}.contact-box p{color:#c7d6ce;line-height:1.8}.contact-box a{color:var(--gold);text-decoration:none;font-weight:750}
+footer{background:#061a16;color:#9eb1a7;padding:22px max(8vw,28px);font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){nav{gap:12px}nav a:not(.navcta){display:none}.hero{grid-template-columns:1fr;padding-top:52px}.portrait{min-height:300px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}}
+@media(max-width:480px){header{padding:0 18px}.brand{font-size:14px}.hero{padding-left:22px;padding-right:22px}.steps{grid-template-columns:1fr}section{padding:58px 22px}.hero p{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">CL</div><span>Trương Chí Linh <small style="font-weight:500;color:#718078">| GLS</small></span></div><nav><a href="#quytrinh">Quy trình</a><a href="#giaiphap">Giải pháp</a><a href="#mangluoi">Mạng lưới</a><a href="#lienhe" class="navcta">Liên hệ</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="eyebrow">Logistics Sales Specialist · GLS</div><h1>Trương Chí Linh<br><span>(Brian)</span></h1><h2>Vận tải hàng hóa bằng container</h2><p>Tôi phụ trách tư vấn giải pháp vận tải container và đường bộ tại GLS. Cùng đội ngũ vận hành, tôi phối hợp lựa chọn phương án phù hợp với lịch giao nhận và ngân sách của doanh nghiệp, đồng thời theo sát lô hàng trong quá trình vận chuyển.</p><div class="actions"><a class="btn" href="mailto:sale.clo@globallogisticservice.com?subject=Yeu%20cau%20bao%20gia%20van%20tai">Yêu cầu báo giá</a><a class="btn secondary" href="tel:+84942237104">Gọi tư vấn</a></div><div class="tags"><span class="tag">DOOR – DOOR</span><span class="tag">TÀU – CẢNG – XE</span><span class="tag">VẬN TẢI NỘI ĐỊA</span></div></div>
+<div class="portrait" aria-label="Khu vực ảnh đại diện"><div class="monogram">CL</div><small>LOGISTICS · CONNECT · DELIVER</small></div>
+</div>
+<section id="giaiphap"><div class="section-kicker">Giải pháp vận chuyển</div><h2 class="section-title">Đồng hành cùng hàng hóa của doanh nghiệp</h2><p class="lead">Tập trung tư vấn phương án vận chuyển phù hợp với đặc điểm hàng hóa, điểm lấy – giao, thời gian yêu cầu và ngân sách của khách hàng.</p><div class="grid">
+<div class="card"><div class="num">01 / CONTAINER</div><h3>Vận tải container</h3><p>Tư vấn phương án vận chuyển container nội địa, kết nối điểm đóng hàng, cảng và điểm nhận hàng.</p></div>
+<div class="card"><div class="num">02 / ROAD FREIGHT</div><h3>Vận tải đường bộ</h3><p>Trao đổi phương án vận chuyển hàng hóa bằng đường bộ theo tuyến, loại hàng và yêu cầu giao nhận.</p></div>
+<div class="card"><div class="num">03 / DOOR TO DOOR</div><h3>Giao nhận trọn tuyến</h3><p>Phối hợp các khâu vận chuyển từ điểm lấy hàng đến điểm giao hàng theo kế hoạch thống nhất.</p></div>
+</div></section>
+<section class="process" id="quytrinh"><div class="section-kicker">Quy trình làm việc</div><h2 class="section-title">Rõ thông tin – sát tiến độ</h2><p class="lead">Mỗi yêu cầu được tiếp nhận và trao đổi cụ thể trước khi thống nhất phương án vận chuyển.</p><div class="steps">
+<div class="step"><b>01</b><h3>Tiếp nhận nhu cầu</h3><p>Thông tin hàng hóa, khối lượng, điểm lấy và điểm giao.</p></div>
+<div class="step"><b>02</b><h3>Tư vấn phương án</h3><p>Trao đổi tuyến đường, loại phương tiện và lịch trình dự kiến.</p></div>
+<div class="step"><b>03</b><h3>Báo giá & xác nhận</h3><p>Thống nhất chi phí, điều kiện giao nhận và kế hoạch thực hiện.</p></div>
+<div class="step"><b>04</b><h3>Theo sát lô hàng</h3><p>Phối hợp cập nhật tình trạng và hỗ trợ trong quá trình vận chuyển.</p></div>
+</div></section>
+<section id="mangluoi"><div class="section-kicker">Kết nối vận tải</div><h2 class="section-title">Linh hoạt theo tuyến hàng</h2><p class="lead">Tiếp nhận nhu cầu vận chuyển hàng nội địa giữa nhà máy, kho hàng, khu công nghiệp và cảng biển. Vui lòng gửi tuyến cụ thể để được kiểm tra phương án và báo giá.</p></section>
+<section class="contact" id="lienhe"><div class="section-kicker">Kết nối với tôi</div><h2 class="section-title">Anh/chị cần báo giá vận chuyển?</h2><p class="lead">Gửi thông tin tuyến hàng, loại hàng và thời gian dự kiến. Tôi sẽ liên hệ trao đổi phương án phù hợp.</p><div class="contact-grid">
+<div class="contact-box"><h3>Trương Chí Linh (Brian)</h3><p>Logistics Sales Specialist · GLS</p><p>Điện thoại: <a href="tel:+84942237104">0942 237 104</a><br>Điện thoại: <a href="tel:+84974679992">0974 679 992</a><br>Email: <a href="mailto:sale.clo@globallogisticservice.com">sale.clo@globallogisticservice.com</a></p><a class="btn" href="mailto:sale.clo@globallogisticservice.com?subject=Yeu%20cau%20bao%20gia">Gửi yêu cầu báo giá</a></div>
+<div class="contact-box"><h3>Thông tin để báo giá nhanh</h3><p>• Tên hàng và đặc điểm hàng hóa<br>• Loại container / phương tiện (nếu đã xác định)<br>• Điểm lấy hàng và điểm giao hàng<br>• Sản lượng, số chuyến và thời gian dự kiến</p><p style="font-size:13px">Có thể gọi điện hoặc gửi email để trao đổi trực tiếp.</p></div>
+</div></section>
+</main><footer><span>© 2026 Trương Chí Linh · GLS Logistics</span><span>Vận tải container & đường bộ · Kết nối tin cậy</span></footer>
+</body></html>
